@@ -1,0 +1,16 @@
+KRIEGSKRIEGER – Online auf Render
+
+1) Alle 3 Dateien (index.html, server.js, package.json) in dein GitHub-Repo legen
+   (die alte index.html ersetzen).
+2) Auf render.com: New + -> "Web Service" (NICHT Static Site) -> dein Repo wählen.
+   Runtime: Node
+   Build Command: npm install
+   Start Command: npm start
+   Instance Type: Free
+3) Fertig. Die Adresse von Render ist dein Spiel. Unter "ONLINE" kannst du
+   private Räume (mit Code) oder öffentliche Räume erstellen. "SOLO STARTEN"
+   geht wie bisher.
+
+Hinweis: Der kostenlose Render-Server schläft nach 15 Minuten ohne Spieler ein.
+Der erste Online-Verbindungsversuch danach dauert bis zu 1 Minute.
+Der Host (wer den Raum erstellt) rechnet das Spiel – er sollte das Spiel offen lassen.
